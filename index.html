@@ -359,7 +359,7 @@ $('env').onclick = function(){
   $('blow').onclick = function(){
     if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) { fallback(); return; }
     navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(s => {
-      stream = s; this.classList.add('hide'); $('mic').textContent = 'Now blow! 💨';
+      stream = s; this.classList.add('hide'); $('mic').textContent = 'Now blow into your mic! 💨';
       const AC = window.AudioContext || window.webkitAudioContext; audioCtx = new AC();
       const an = audioCtx.createAnalyser(); an.fftSize = 1024; audioCtx.createMediaStreamSource(s).connect(an);
       const buf = new Uint8Array(an.fftSize); let prog = 0, base = 0, n = 0;
