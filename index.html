@@ -196,7 +196,7 @@ const CONFIG = {
     "I wanted to make you something that feels like you: soft, warm and a little bit special. Every word on this page is for you.",
     "Thank you for being the kind of person who makes everyone around you feel lucky. Out of all the people I've met in this year, I'm glad it was you who became such a special part of mine.",
     "Thank you for the happiness you've brought me, for the memories we've made, and for making ordinary days feel like something worth remembering. ",
-    "I may not always know how to put my feelings into words but having you in my life is something I'll never take for granted. I'm grateful this year gave me you and I still hope I'll still have you in the next year and the next😂 I hope life gives us enough time to become a thousand different versions of ourselves together.❤️. ",
+    "I may not always know how to put my feelings into words but having you in my life is something I'll never take for granted.I'm grateful this year brought you into my life. And selfishly, I hope I get to have you around for many more years. 😂❤️ I hope life gives us enough time to become a thousand different versions of ourselves together.❤️. ",
     "& I hope this new chapter gives you peace, joy and every good thing you’ve been praying for.",
     "Keep smiling, keep chasing your dreams, and know that I’ll always be cheering you on.",
     "HAPPY 23RD BIRTHDAY, DEBY! 🎉🎂🎈"
@@ -228,7 +228,7 @@ const CONFIG = {
     micHint: "Tap, then blow into your mic",
     blowButton: "Blow the candles 🎤",
     final: "Now go celebrate like the queen you are. 👑<br>One more thing is waiting for you…",
-    flowerButton: "Tap for a suprise 🌸",
+    flowerButton: "Tap for a surprise 🌸",
     flowerUrl: "https://praisekinyanjui.github.io/HappyBirthdayDeby/"
   },
 
@@ -263,7 +263,7 @@ $('heroName').textContent = CONFIG.name;
 $('heroTag').textContent = CONFIG.hero.tag;
 $('readBtn').textContent = CONFIG.hero.button;
 $('letterText').innerHTML = '<p class="to">Dear ' + CONFIG.name + ',</p>' + CONFIG.letter.map(t => '<p>' + t + '</p>').join('') + '<p>' + CONFIG.letterClosing + '</p>';
-$('letterSign').textContent = "Love, " + CONFIG.from;
+$('letterSign').textContent = "With affection, " + CONFIG.from;
 $('wishTitle').textContent = CONFIG.wish.title;
 $('mic').textContent = CONFIG.wish.micHint;
 $('blow').textContent = CONFIG.wish.blowButton;
@@ -287,7 +287,7 @@ $('env').onclick = function(){
   const R = CONFIG.reasons, total = R.list.length, seen = new Set(), out = $('rOut');
   let timer = null, finished = false;
   $('rEyebrow').textContent = R.eyebrow;
-  $('rTitle').textContent = total + " reasons why I love you";
+  $('rTitle').textContent = total + " little things I adore about you";
   $('rHint').textContent = R.hint;
   $('rdone').textContent = R.done;
   $('rcount').textContent = '0/' + total + ' reasons loaded';
